@@ -1,0 +1,124 @@
+/* General reset and body styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+}
+
+/* Green header strip */
+.header {
+    background-color: #91C0B2; /* Green color matching the Statue of Liberty */
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 3em;
+    font-family: 'Times New Roman', Times, serif;
+    color: black; /* Text color black */
+}
+
+/* Main content area */
+.main-content {
+    display: flex;
+    height: calc(100vh - 80px); /* Full height minus header */
+}
+
+/* 1/4 Section (Sidebar) */
+.sidebar {
+    width: 25%; /* 1/4 of the page */
+    background-color: #1c1c1c; /* Slightly lighter black for contrast */
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content horizontally */
+    text-align: center; /* Center text */
+}
+
+.sidebar h2 {
+    font-size: 1.5em;
+    color: #91C0B2; /* Matching green color for headings */
+    margin-bottom: 15px;
+}
+
+.sidebar p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    color: #b0b0b0; /* Light grey for text */
+}
+
+.sidebar ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left; /* Left-align bullet points */
+    margin-bottom: 20px;
+    color: #b0b0b0; /* Light grey for text */
+}
+
+.sidebar ul li {
+    margin-bottom: 8px;
+}
+
+/* Center the upload button in the sidebar */
+.upload-button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 20px;
+    background-color: #91C0B2; /* Matching green color */
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: center; /* Center the button horizontally */
+}
+
+.upload-button:hover {
+    background-color: #78a096; /* Slightly darker green on hover */
+}
+
+/* 3/4 Section (Content Display) */
+.content-display {
+    width: 75%; /* 3/4 of the page */
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Typing effect area */
+.typing-area {
+    font-size: 1.5em;
+    white-space: pre-wrap; /* Preserve spaces and line breaks */
+    border-left: 3px solid #91C0B2; /* Border to indicate typing area */
+    padding-left: 10px;
+    color: #b0b0b0; /* Light grey text color */
+    min-height: 100px; /* Minimum height to keep space for content */
+}
+
+/* Circular button to display answer */
+.circle-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #91C0B2; /* Matching green color */
+    color: black;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.circle-button:hover {
+    background-color: #78a096; /* Slightly darker green on hover */
+}

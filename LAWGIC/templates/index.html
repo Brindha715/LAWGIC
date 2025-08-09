@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawgic: Transforming Law with AI's Magic</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap">
+</head>
+<body>
+    <div class="content-wrapper">
+        <div class="text-content">
+            <h1>
+                <span class="highlight anim-left law">LAW</span><span class="highlight anim-right gic">GIC</span>
+            </h1>
+            <br><h2>Transforming Law with AI's Magic</h2></br>
+            <p>Effortlessly navigate complex legal landscapes with our AI-powered categorization and insightful case summaries.</p>
+            <a href="{{ url_for('categorize') }}">
+                <button class="get-started">CATEGORISE</button>
+            </a>
+            <a href="{{ url_for('summary') }}">
+                <button class="get-started">SUMMARISE</button>
+            </a>
+        </div>
+        <div class="image-content">
+            <img src="{{ url_for('static', filename='images/image.png') }}" alt="Lady" class="corner-image">           
+        </div>
+    </div>
+</body>
+</html>

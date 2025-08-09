@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.content-wrapper {
+    display: flex;
+    width: 75%;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.text-content {
+    text-align: center;
+}
+
+h1 {
+    font-size: 8em; /* Increased font size */
+    line-height: 1.2;
+    margin: 0;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    color: #91C0B2; /* Statue of Liberty green */
+    position: relative;
+}
+
+.law {
+    font-family: 'Times New Roman', Times, serif; /* Specific font for LAW */
+    position: relative;
+    animation: slideInLeft 2s forwards; /* Slide from the left */
+}
+
+.gic {
+    font-family: 'Times New Roman', Times, serif; /* Specific font for GIC */
+    position: relative;
+    animation: slideInRight 2s forwards; /* Slide from the right */
+}
+
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-100vw); /* Start off-screen to the left */
+    }
+    100% {
+        transform: translateX(0); /* End at the center */
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        transform: translateX(100vw); /* Start off-screen to the right */
+    }
+    100% {
+        transform: translateX(0); /* End at the center */
+    }
+}
+
+h2 {
+    font-size: 2.5em; /* Increased font size */
+    margin: 20px 0;
+}
+
+p {
+    margin-top: 20px;
+    font-size: 1.5em; /* Increased font size */
+    color: #b0b0b0;
+}
+
+.get-started {
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 1.2em; /* Increased font size */
+    border: none;
+    border-radius: 20px; /* Curved corners */
+    background-color: #91C0B2; /* Statue of Liberty green */
+    color: black; /* Black text */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.get-started:hover {
+    background-color: white; /* Slightly darker green on hover */
+}
+
+.button-categorise {
+    margin-right: 10px; /* Space between buttons */
+}
+
+.button-summarise {
+    margin-left: 10px; /* Space between buttons */
+}
+
+.image-content {
+    position: fixed;
+    bottom: 0;
+    left: 85%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.image-content img {
+    width: 30vw;
+    height: auto;
+}

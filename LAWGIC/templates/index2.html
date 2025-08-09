@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles2.css') }}">
+</head>
+<body>
+    <div class="header">
+        <h1>CATEGORY</h1>
+    </div>
+
+    <div class="main-content">
+        <div class="sidebar">
+            <h2>Understanding the category of your case is crucial</h2>
+            <p>Our AI-powered tool will help you sort through complex legal documents.</p>
+            <br>Here are some quick tips:</br>
+            <ul>
+                <li>Ensure your documents are clear and legible.</li>
+                <li>Upload file in XML format.</li>
+            </ul>
+            <form action="{{ url_for('categorize') }}" method="post" enctype="multipart/form-data">
+                <input type="file" name="file" accept=".xml">
+                <button type="submit" class="upload-button">Upload and Categorize</button>
+            </form>
+        </div>
+
+        <div class="content-display">
+            <div class="typing-area" id="typing-area">
+                <p id="classification-result">Your case will be classified here.</p>
+            </div>
+            <button class="circle-button" onclick="displayAnswer()">➤</button>
+        </div>
+    </div>
+
+    <script src="typingEffect.js"></script>
+    <script>
+       function displayAnswer() {
+    var classificationResult = document.getElementById('classification-result');
+    console.log("Fetching classification result...");
+
+    // Fetch the classification result from the server
+    fetch('/get_classification_result')
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            return response.json();
+        })
+        .then(data => {
+            console.log("Received data:", data);
+            if (data.classification) {
+                classificationResult.textContent = 'This case file classifies as: ' + data.classification;
+            } else {
+                classificationResult.textContent = 'The model couldn\'t classify this case.';
+            }
+        })
+        .catch(error => {
+            console.error('There was a problem with the fetch operation:', error);
+            classificationResult.textContent = 'Error fetching classification result.';
+        });
+}
+
+    </script>
+</body>
+</html>
